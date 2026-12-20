@@ -1,35 +1,49 @@
 <div align="center">
 
-# Samuel Augusto
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,100:19B89A&height=200&section=header&text=Samuel%20Augusto&fontSize=46&fontColor=F4F7FA&fontAlignY=36&desc=Sistemas%20web%20sob%20medida%20para%20pequenas%20empresas&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Samuel Augusto"/>
 
-**Sistemas web sob medida para pequenas empresas** · Patrocínio-MG
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=19B89A&center=true&vCenter=true&width=560&lines=Tirando+empresas+da+planilha;Node.js+%C2%B7+TypeScript+%C2%B7+Fastify+%C2%B7+PostgreSQL;Patroc%C3%ADnio-MG+e+regi%C3%A3o" alt="Tirando empresas da planilha"/>
 
-<a href="https://www.linkedin.com/in/samuelaugusto-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://wa.me/5534988418588" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="https://www.linkedin.com/in/samuelaugusto-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-101D35?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a> <a href="https://wa.me/5534988418588" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-19B89A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
 </div>
 
----
+<br/>
 
-### Sobre mim
+### 👨‍💻 Sobre mim
 
-Ajudo pequenas empresas a sair da planilha com sistemas feitos para a rotina delas, não o contrário. Hoje divido meu tempo entre projetos para clientes e o estágio de TI na **Sicoob Coopacredi**, enquanto curso **Análise e Desenvolvimento de Sistemas na UniCesumar**.
+Ajudo pequenas empresas a sair da planilha com sistemas feitos para a rotina delas, não o contrário.
 
-### Em que estou trabalhando
+| 💼 Hoje | 🎓 Formação | 📍 Onde |
+|:---:|:---:|:---:|
+| Estágio de TI na **Sicoob Coopacredi** e projetos para clientes | **ADS** na UniCesumar (2027) | Patrocínio-MG e região |
+
+### 🔨 Em que estou trabalhando
 
 | Projeto | Status |
-|---|---|
-| Sistema de convênio com QR Code para um cinema | Em desenvolvimento |
+|---|:---:|
+| Sistema de convênio com QR Code para um cinema | 🟢 Em desenvolvimento |
 
-### Tecnologias
+### 🧰 Tecnologias
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+<div align="center">
 
-### Estudando agora
+<img src="https://skillicons.dev/icons?i=nodejs,ts,js,postgres,lua,git,github,vscode,figma&perline=9" alt="Tecnologias"/>
+
+<sub>+ **Fastify** no back-end</sub>
+
+</div>
+
+### 📚 Estudando agora
 
 `Segurança de APIs` · `Controle de acesso` · `Infraestrutura e hospedagem`
 
----
+<br/>
 
 <div align="center">
-<sub>Sua empresa ainda depende de planilha? Vamos conversar.</sub>
+
+**Sua empresa ainda depende de planilha? [Vamos conversar.](https://wa.me/5534988418588)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:19B89A,100:101D35&height=110&section=footer" width="100%" alt=""/>
+
 </div>
