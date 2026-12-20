@@ -22,7 +22,7 @@ Ajudo pequenas empresas a sair da planilha com sistemas feitos para a rotina del
 
 | Projeto | Status |
 |---|:---:|
-| Sistema de convênio com QR Code para um cinema | 🟢 Em desenvolvimento |
+| Rede social para quem quer aprender: feed escolhido pelo usuário, rolagem limitada e revisão no estilo Anki | 🟡 Em planejamento |
 
 ### 🧰 Tecnologias
 
